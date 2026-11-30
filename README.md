@@ -8,6 +8,9 @@
 
 <sub>Real Zed 1.30 screenshots with Zed's default fonts and icons.</sub>
 
+> [!NOTE]
+> This project is fully vibe coded: the generator, theme mappings, docs and screenshots were written with an AI coding assistant (Claude Code), directed and reviewed by me.
+
 ## Themes
 
 There are 16 themes: 4 seed colors, each in light and dark, each in standard and high contrast.

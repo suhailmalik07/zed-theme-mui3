@@ -1,0 +1,31 @@
+// Material 3 look for Zed: merge these keys into ~/.config/zed/settings.json.
+// Fonts: run ./scripts/install-fonts.sh first (Google Sans Flex + Google Sans Code).
+{
+  "theme": { "mode": "system", "light": "Material 3 Light", "dark": "Material 3 Dark" },
+  "icon_theme": { "mode": "system", "light": "Material 3 Icons Light", "dark": "Material 3 Icons Dark" },
+
+  // M3 type scale: UI ≈ Body Medium / Label Large (14sp), Google Sans Flex.
+  "ui_font_family": "Google Sans Flex",
+  "ui_font_size": 15,
+  "ui_font_weight": 400,
+  "buffer_font_family": "Google Sans Code",
+  "buffer_font_size": 14,
+  "buffer_line_height": "comfortable",
+
+  // Quieter chrome, closer to M3's calm surfaces.
+  "tabs": { "file_icons": true, "git_status": true },
+  "cursor_shape": "bar",
+  "current_line_highlight": "all",
+  "scrollbar": { "show": "auto" },
+  "project_panel": { "indent_size": 16, "entry_spacing": "comfortable" },
+
+  // Calmer chrome, like an M3 top app bar: fewer buttons and lines.
+  "title_bar": { "show_sign_in": false, "show_onboarding_banner": false },
+  "tab_bar": { "show_nav_history_buttons": false, "show_tab_bar_buttons": false },
+  "toolbar": { "quick_actions": false },
+  "gutter": { "folds": false },
+  "rounded_selection": true
+
+  // Optional: roomier M3-like spacing (Zed marks this unstable; some UI may misalign).
+  // "unstable.ui_density": "comfortable"
+}

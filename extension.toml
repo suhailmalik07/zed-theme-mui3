@@ -1,0 +1,9 @@
+id = "material-3-theme"
+name = "Material 3 Theme"
+version = "0.3.0"
+schema_version = 1
+description = "Material Design 3 (Material You) for Zed: dynamic-color themes plus a seed-tinted Material Symbols icon theme, light and dark."
+authors = ["Suhail Malik"]
+repository = "https://github.com/suhailmalik07/zed-theme-mui3"
+themes = ["themes/material-3.json"]
+icon_themes = ["icon_themes/material-3-icons.json"]

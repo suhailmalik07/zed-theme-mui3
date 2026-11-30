@@ -1,0 +1,21 @@
+{
+  "name": "zed-theme-mui3",
+  "version": "0.3.0",
+  "description": "Material Design 3 (Material You) themes and icons for the Zed editor",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suhailmalik07/zed-theme-mui3.git"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs && node scripts/build-icons.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "devDependencies": {
+    "@material-symbols/svg-400": "^0.49.0",
+    "@material/material-color-utilities": "^0.3.0"
+  },
+  "packageManager": "pnpm@10.34.7"
+}

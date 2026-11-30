@@ -2,7 +2,11 @@
 
 [Material Design 3](https://m3.material.io/) (Material You) themes for the [Zed](https://zed.dev) editor. Every color is generated with Google's [`material-color-utilities`](https://github.com/material-foundation/material-color-utilities), the same HCT color math Android uses for dynamic color. The project also includes a matching [Material Symbols](https://fonts.google.com/icons) file-icon theme.
 
-![Material 3 themes for Zed: dark and light previews](docs/preview.png)
+| Material 3 Light | Material 3 Dark |
+| --- | --- |
+| ![Zed with Material 3 Light and Material 3 Icons Light](docs/screenshot-light.png) | ![Zed with Material 3 Dark and Material 3 Icons Dark](docs/screenshot-dark.png) |
+
+<sub>Real Zed 1.30 screenshots with default fonts, Material 3 color theme and Material 3 icon theme.</sub>
 
 ## What's included
 
@@ -46,8 +50,8 @@ For the full M3 look, also merge in `settings.m3.jsonc`. To get the fonts, run `
 - **Vim mode indicators** use M3 container pairs (`primaryContainer`, `tertiaryContainer`, and so on).
 - **Coverage:** every color key in Zed 1.x is set, including diff hunks, minimap, debugger and word-diff keys that aren't in the published v0.2.0 schema.
 - **Icons:**
-  - Folders are filled and use `primary`.
-  - Each file type gets a Material Symbol and a harmonized hue.
+  - Folders are filled and use `primary`. Source files use `tertiary`, config and data files use `secondary`, and documents and media use neutral `onSurfaceVariant`. These are M3 scheme roles, not a rainbow of colors.
+  - Each file type gets its own Material Symbol.
   - Material Symbols has no brand logos, so languages use a fitting glyph: `coffee` for Java, `water_drop` for Elixir, `ac_unit` for Nix, `memory` for C.
 
 ## Limits

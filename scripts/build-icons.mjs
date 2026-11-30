@@ -146,6 +146,19 @@ const FILES = {
   vbproj: ["package_2", "indigo"],
 };
 
+// M3 is restrained: icons take scheme roles, not a rainbow. Folders are
+// primary; source code is tertiary; config/data/infra is secondary;
+// documents, media and housekeeping files are neutral onSurfaceVariant.
+// (The per-key hues in FILES are kept for reference / a future colorful variant.)
+const CONFIG = new Set(
+  "json yaml toml kdl cue settings editorconfig eslint prettier stylelint docker helm terraform hcl bicep heroku puppet storage surrealql prisma vs_sln csproj fsproj vbproj vcs gitlab diff".split(" "),
+);
+const NEUTRAL = new Set(
+  "default document markdown image video audio font lock log backup vs_suo".split(" "),
+);
+const m3Role = (key) =>
+  NEUTRAL.has(key) ? "muted" : CONFIG.has(key) ? "secondary" : "tertiary";
+
 function svg(name, fill) {
   const src = readFileSync(join(SYMBOLS, `${name}.svg`), "utf8");
   // Material Symbols draw in a 960 box (viewBox 0 -960 960 960).
@@ -182,7 +195,7 @@ function iconTheme({ name, seed }, isDark) {
 
   const file_icons = {};
   for (const [key, [symbol, color]] of Object.entries(FILES)) {
-    file_icons[key] = { path: put(`${key}.svg`, symbol, roles[color]) };
+    file_icons[key] = { path: put(`${key}.svg`, symbol, roles[m3Role(key)]) };
   }
 
   return {

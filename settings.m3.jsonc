@@ -2,7 +2,6 @@
 // Fonts: run ./scripts/install-fonts.sh first (Google Sans Flex + Google Sans Code).
 {
   "theme": { "mode": "system", "light": "Material 3 Light", "dark": "Material 3 Dark" },
-  "icon_theme": { "mode": "system", "light": "Material 3 Icons Light", "dark": "Material 3 Icons Dark" },
 
   // M3 type scale: UI ≈ Body Medium / Label Large (14sp), Google Sans Flex.
   "ui_font_family": "Google Sans Flex",
